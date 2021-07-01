@@ -3,8 +3,8 @@ need to write markdown
 
 ## MARKDOWN
 - [x] make wiki
--[] link to cheat sheet
+- [] link to cheat sheet
 
 ## gitpages
--[] make web page
--[] use ci/cd
+- [] make web page
+- [] use ci/cd
